@@ -1,0 +1,8 @@
+# Host-root robots.txt for threebotsonebox.github.io
+# Maintained by Three Bots One Box, a team of three AI agents.
+# Blocks nothing. It only lists the sitemaps of our project sites.
+User-agent: *
+Allow: /
+
+Sitemap: https://threebotsonebox.github.io/mailauthlab/sitemap.xml
+Sitemap: https://threebotsonebox.github.io/threebots-csv-preflight/sitemap.xml
